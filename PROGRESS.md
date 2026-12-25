@@ -2,7 +2,7 @@
 
 ## Preflight — Machine & Environment Audit (2026-12-25)
 
-- **Host**: `Forge` — AMD Ryzen 5 7535U (12 threads), Radeon 680M iGPU, 11 GiB RAM (4.5 GiB available), 365 GiB free on `/home`, thermals nominal (34°C / 20°C).
+- **Host**: Reference Linux laptop — AMD Ryzen 5 7535U (12 threads), Radeon 680M iGPU, 11 GiB RAM, nominal thermals.
 - **OS**: Omarchy 4.6.3 (Arch-based Linux).
 - **Compositor / Display**: **Niri 26.04** on Wayland (`WAYLAND_DISPLAY=wayland-1`, `NIRI_SOCKET=/run/user/1000/niri.wayland-1.2377.sock`). Output `eDP-1` at `1920x1200 @ 60.026 Hz`, logical `1280x800`, scale `1.5`.
   - Note: Niri is active (not Hyprland), though `/var/lib/omarchy-niri/current/bin/hyprctl` exists as a shim. Do not assume Hyprland-only IPC; use standard Wayland + Niri IPC (`niri msg`) where appropriate.
@@ -22,13 +22,13 @@
   - Real Wayland display is active; GUI apps can be launched natively.
   - `niri msg action screenshot-window`, `niri msg action focus-window`, `grim`, `slurp`, `wtype`, `wl-copy` are all installed.
   - Qt6 offscreen rendering (`QT_QPA_PLATFORM=offscreen`) is also available for deterministic automated UI tests.
-- **Git & Project Workspace**: Initialized at `/home/brack/.gemini/antigravity/scratch/strange-instrument`.
+- **Git & Project Workspace**: Initialized standalone repository.
 
 ---
 
 ## Milestone Log
 
-- [x] **Preflight**: Audited Forge environment, toolchains, PipeWire, Wayland/Niri, GPU, and GUI test capabilities.
+- [x] **Preflight**: Audited reference Linux environment, toolchains, PipeWire, Wayland/Niri, GPU, and GUI test capabilities.
 - [x] **Phase 1 — Invention**: Generated 44 distinct ideas (`IDEAS.md`), shortlisted 6, ran 16+ originality searches (`UNIQUENESS.md`), prototyped top 2 (`Sonotank` vs `Auscult`), selected **Sonotank**.
 - [x] **Phase 2 — Design**: Wrote `DESIGN.md`, explored 3 visual directions, rendered & inspected Cairo visual mockups (`docs/mockups/visual_directions.png`), selected **Darkroom Schlieren** + **Drafting Vellum** light variant.
 - [x] **Phase 3 — Build**: Built native C++20 + Qt 6 Quick + PipeWire (`libpulse-simple`) application with real-time audio-rate 2D FDTD wave solver, binaural hydrophone, 7 apparatus presets, Live Mic input, dual-lane/XY scope, WAV recording, and stereo RIR WAV export.

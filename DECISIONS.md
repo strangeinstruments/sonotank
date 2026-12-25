@@ -11,7 +11,7 @@
 
 ## 2. Native Technology Stack: C++20 + Qt 6 Quick (QML) + PipeWire (`libpulse-simple`)
 - **Why C++20 + Qt 6 Quick**:
-  - Qt 6.12.1 (`Qt6Core`, `Qt6Quick`, `Qt6QuickControls2`, `Qt6Svg`, `Qt6WaylandClient`), CMake 4.5.1, Ninja 1.13.2, and GCC 16.2.1 are all pre-installed on Forge.
+  - Qt 6.12.1 (`Qt6Core`, `Qt6Quick`, `Qt6QuickControls2`, `Qt6Svg`, `Qt6WaylandClient`), CMake 4.5.1, Ninja 1.13.2, and GCC 16.2.1 are all pre-installed on the reference Linux desktop.
   - Zero external crate downloads or network dependency required to build offline from a clean checkout!
   - C++20 gives bare-metal SIMD/auto-vectorized performance for the real-time 24 kHz FDTD audio thread, while Qt Quick gives crisp HiDPI Wayland UI, smooth 60 FPS `QQuickPaintedItem` / GPU-uploaded texture rendering, native keyboard shortcuts, light/dark palette support, and deterministic offscreen + live Wayland testing.
 - **Why `libpulse-simple` (over PipeWire 1.6.12's `pipewire-pulse`)**:
