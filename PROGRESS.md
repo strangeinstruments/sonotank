@@ -29,8 +29,8 @@
 ## Milestone Log
 
 - [x] **Preflight**: Audited Forge environment, toolchains, PipeWire, Wayland/Niri, GPU, and GUI test capabilities.
-- [ ] **Phase 1 — Invention**: Generate 40+ ideas, shortlist 6, run originality searches (`UNIQUENESS.md`), prototype top 2–3, select final concept.
-- [ ] **Phase 2 — Design**: Create `DESIGN.md`, explore 3 visual directions, produce rendered mockups, select strongest direction.
-- [ ] **Phase 3 — Build**: Implement native Linux application, signature interaction first.
-- [ ] **Phase 4 — Test, Break & Polish**: Automated tests, real GUI testing + screenshots, adversarial testing, 2 independent critiques, 5+ polish rounds (`ISSUES.md`).
-- [ ] **Phase 5 — Ship**: Clean-checkout build, icon, screenshots, README, license, attributions, final verification.
+- [x] **Phase 1 — Invention**: Generated 44 distinct ideas (`IDEAS.md`), shortlisted 6, ran 16+ originality searches (`UNIQUENESS.md`), prototyped top 2 (`Sonotank` vs `Auscult`), selected **Sonotank**.
+- [x] **Phase 2 — Design**: Wrote `DESIGN.md`, explored 3 visual directions, rendered & inspected Cairo visual mockups (`docs/mockups/visual_directions.png`), selected **Darkroom Schlieren** + **Drafting Vellum** light variant.
+- [x] **Phase 3 — Build**: Built native C++20 + Qt 6 Quick + PipeWire (`libpulse-simple`) application with real-time audio-rate 2D FDTD wave solver, binaural hydrophone, 7 apparatus presets, Live Mic input, dual-lane/XY scope, WAV recording, and stereo RIR WAV export.
+- [x] **Phase 4 — Test, Break & Polish**: Verified 9 unit/invariant tests via CTest (234 ms), verified live Niri Wayland window + PipeWire `float32le 2ch 48000Hz` stream, conducted two fresh-context independent reviews (Design Critic + Uninformed First-Time User), and completed 5 polish rounds (`ISSUES.md`).
+- [x] **Phase 5 — Ship**: Created README, MIT LICENSE, `.gitignore`, custom SVG icon, `.desktop` file, real screenshots, and verified clean-checkout build & test.

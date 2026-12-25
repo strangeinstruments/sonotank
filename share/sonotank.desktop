@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Sonotank
+GenericName=Acoustic Wave Tank
+Comment=Real-time 2D physical acoustic wave tank with a movable binaural hydrophone and live PipeWire sound
+Exec=sonotank
+Icon=sonotank
+Terminal=false
+Categories=Audio;Science;Physics;
+Keywords=acoustics;wave;fdtd;pipewire;hydrophone;physics;sound;
+StartupWMClass=sonotank

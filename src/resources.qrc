@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Main.qml</file>
+        <file alias="sonotank.svg">../share/sonotank.svg</file>
+    </qresource>
+</RCC>

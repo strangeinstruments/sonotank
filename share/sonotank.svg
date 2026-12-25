@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="6" y="6" width="116" height="116" rx="18" fill="#0D1114" stroke="#2A3540" stroke-width="4"/>
+  <!-- Concentric acoustic waves from emitter -->
+  <circle cx="38" cy="64" r="16" fill="none" stroke="#74E0F8" stroke-width="2.5" opacity="0.45"/>
+  <circle cx="38" cy="64" r="28" fill="none" stroke="#74E0F8" stroke-width="2.5" opacity="0.72"/>
+  <!-- Brass double-slit barrier -->
+  <rect x="64" y="14" width="6" height="32" rx="1.5" fill="#B8A88A"/>
+  <rect x="64" y="56" width="6" height="16" rx="1.5" fill="#B8A88A"/>
+  <rect x="64" y="82" width="6" height="32" rx="1.5" fill="#B8A88A"/>
+  <!-- Diffracted interference arcs -->
+  <path d="M 74 36 A 24 24 0 0 1 74 84" fill="none" stroke="#74E0F8" stroke-width="2.4" opacity="0.65"/>
+  <path d="M 78 24 A 40 40 0 0 1 78 104" fill="none" stroke="#74E0F8" stroke-width="2.2" opacity="0.42"/>
+  <!-- Amber emitter -->
+  <circle cx="38" cy="64" r="7.5" fill="#F0AE3E"/>
+  <!-- Binaural hydrophone twin capsules -->
+  <line x1="98" y1="50" x2="98" y2="78" stroke="#E6ECEF" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="98" cy="50" r="6" fill="#74E0F8"/>
+  <circle cx="98" cy="78" r="6" fill="#F0AE3E"/>
+</svg>
